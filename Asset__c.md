@@ -1,16 +1,13 @@
-# 📄 Data Model Design – `Your_Object_API_Name__c`
+# 📄 Data Model Design – `Asset`
 
 ## 🧱 Object Name
-**Label:** Your Object Label  
-**API Name:** `Your_Object_API_Name__c`
+**Label:** Asset  
+**API Name:** `Asset__c`
 
 ---
 
 ## 🎯 Purpose
-_A short summary of what this object represents and why it exists._
-
-> Example:  
-> Stores individual financial assets linked to a snapshot for tracking personal net worth.
+_Stores individual asset info linked to a networth snapshot._
 
 ---
 
